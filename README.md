@@ -18,12 +18,14 @@ Open **index.html** in Chrome or Edge. All HTML, CSS and JavaScript are embedded
 - `test.js`: run `node test.js` to check task logic in a simulated DOM.
 
 ## Deploy to Vercel
-**Vercel URL:** Pending publication. Replace this line with the actual deployed URL.
+**Live website:** https://campusflow-smoky.vercel.app/
+
+**GitHub repository:** https://github.com/yunseeoo-ux/CampusFlow
 
 1. Upload `index.html`, `README.md`, and optionally all other source files to the root of a GitHub repository.
 2. Import that repository into Vercel.
 3. Choose the **Other** framework preset and no build command; deploy from the repository root.
-4. Test the deployed site and add its verified public URL here and in the PRD report.
+4. Open the production URL and test the task interactions.
 
 ## Limitations
 No cross-device synchronization, backend, or user account. Clearing browser storage removes tasks. Browser rendering and online deployment must be verified independently of the automated logic test.
